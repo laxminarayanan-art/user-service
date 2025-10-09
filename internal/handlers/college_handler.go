@@ -1,0 +1,1 @@
+// Handler for college endpoints 
